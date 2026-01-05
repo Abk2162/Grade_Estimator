@@ -1,0 +1,80 @@
+{
+  "branch": "ECM (R22)",
+  "semesters": {
+    "1-1": [
+      { "code": "L110A", "title": "Differential Equations and Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L110B", "title": "English", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L110C", "title": "Applied Physics", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L115A", "title": "Programming for Problem Solving", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L1101", "title": "English Language and Communication Skills Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1102", "title": "Physics Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1151", "title": "Programming for Problem Solving Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "1-2": [
+      { "code": "L120A", "title": "Linear Algebra and Advanced Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L120D", "title": "Engineering Chemistry", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L122A", "title": "Basic Electrical and Electronics Engineering", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L1231", "title": "Engineering Drawing", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L1203", "title": "Chemistry Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1233", "title": "Engineering Workshop/ Manufacturing Practices", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L1221", "title": "Basic Electrical and Electronics Engineering Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "2-1": [
+      { "code": "L210A", "title": "Probability and Statistics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L217B", "title": "Computer Organization", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L216B", "title": "Object Oriented Programming Through JAVA", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L217A", "title": "Electronic Circuit Analysis", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L217C", "title": "Switching Theory And Logic Design", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L2171", "title": "Electronic Circuit Analysis Lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L2162", "title": "Object Oriented Programming Through JAVA Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L2172", "title": "Internship-I", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "2-2": [
+      { "code": "L220D", "title": "Mathematical Foundations of Computer Science", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L227A", "title": "Pulse Digital Circuits", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L227B", "title": "IC Applications", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L225A", "title": "Operating Systems", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L225B", "title": "Computer Networks", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L225C", "title": "Design and Analysis of Algorithms", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L2271", "title": "Pulse Digital Circuits Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L2272", "title": "Operating Systems And Computer Networks Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-1": [
+      { "code": "L31EA", "title": "Business Economics And Financial Analysis", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L314C", "title": "Microprocessors and Microcontrollers Applications", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L315C", "title": "Python Programming", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECME1", "title": "Professional Elective- I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECMO1", "title": "Open Elective-I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L3144", "title": "Microprocessors and Microcontrollers Applications Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L3153", "title": "Python Programming Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L3173", "title": "Internship-II", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "3-2": [
+      { "code": "L326C", "title": "Database Management Systems", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L324C", "title": "VLSI Design and Architecture", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECME2", "title": "Professional Elective –II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECME3", "title": "Professional Elective –III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECMO2", "title": "Open Elective–II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECMO3", "title": "Open Elective –III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L3262", "title": "Database Systems Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L3201", "title": "Life Skills and Professional Skills", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-1": [
+      { "code": "L415C", "title": "Web Technologies", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L414C", "title": "Embedded Systems", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L416C", "title": "Linux Programming", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECME4", "title": "Professional Elective –IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECME5", "title": "Mandatory MOOC (Professional Elective -V)", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECMO4", "title": "Open Elective-IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L4165", "title": "Linux Programming Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L4173", "title": "Mini Project", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "L4174", "title": "Project Stage – I", "credits": 2, "max_int": 100, "max_ext": 0 }
+    ],
+    "4-2": [
+      { "code": "BTECME6", "title": "Professional Elective -VI", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECMO5", "title": "Open Elective -V", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L4271", "title": "Seminar", "credits": 1, "max_int": 50, "max_ext": 0 },
+      { "code": "L4272", "title": "Project stage – II", "credits": 8, "max_int": 40, "max_ext": 60 }
+    ]
+  }
+}

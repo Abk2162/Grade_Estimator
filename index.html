@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="theme-color" content="#7F675B">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Calculate your SGPA easily. A helpful grade estimator for students to track their academic performance.">
+    <meta name="keywords" content="SGPA calculator, GPA calculator, college grades, academic calculator, engineering calculator">
+    <meta property="og:title" content="Grade Estimator - SGPA Calculator">
+    <meta property="og:description" content="Calculate your semester grades and track your academic performance.">
+    <meta property="og:type" content="website">
+    
+    <title>Grade Estimator - SGPA Calculator</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Grade Estimator</h1>
+        <p class="subtitle">Calculate your semester grades</p>
+
+        <div class="error-message" id="errorMessage"></div>
+
+        <div class="selection-section">
+            <div class="form-group">
+                <label for="rollNumber">Roll Number</label>
+                <input type="text" 
+                       id="rollNumber" 
+                       placeholder="Enter your roll number">
+            </div>
+
+            <div class="form-group">
+                <label for="branch">Select Branch *</label>
+                <select id="branch" required>
+                    <option value="">Choose your branch (CSE, ECE, etc.)</option>
+                    <option value="cse">Computer Science Engineering (CSE)</option>
+                    <option value="it">Information Technology (IT)</option>
+                    <option value="ece">Electronics and Communication Engineering (ECE)</option>
+                    <option value="aids">Artificial Intelligence & Data Science (AIDS)</option>
+                    <option value="aiml">Artificial Intelligence & Machine Learning (AIML)</option>
+                    <option value="ce">Civil Engineering (CE)</option>
+                    <option value="ecm">Electronics and Computer Engineering (ECM)</option>
+                    <option value="cse(aiml)">CSE - Artificial Intelligence & Machine Learning</option>
+                    <option value="cse(aids)">CSE - Artificial Intelligence & Data Science</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="year">Regulation Year *</label>
+                <select id="year" required>
+                    <option value="">Select your admission year</option>
+                    <option value="2022">2022-2026</option>
+                    <option value="2023">2023-2027</option>
+                    <option value="2024">2024-2028</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="semester">Select Semester *</label>
+                <select id="semester" required disabled>
+                    <option value="">Choose your current semester</option>
+                    <option value="1-1">1-1 (First Year - First Semester)</option>
+                    <option value="1-2">1-2 (First Year - Second Semester)</option>
+                    <option value="2-1">2-1 (Second Year - First Semester)</option>
+                    <option value="2-2">2-2 (Second Year - Second Semester)</option>
+                    <option value="3-1">3-1 (Third Year - First Semester)</option>
+                    <option value="3-2">3-2 (Third Year - Second Semester)</option>
+                    <option value="4-1">4-1 (Fourth Year - First Semester)</option>
+                    <option value="4-2">4-2 (Fourth Year - Second Semester)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="subjects-section" id="subjectsSection">
+            <div class="assume-section">
+                <h3>✨ Quick Estimate / Auto-Fill</h3>
+                <p>Quickly fill all fields with expected marks.</p>
+                <div class="assume-inputs">
+                    <div class="input-group">
+                        <label>Set Default Internals</label>
+                        <input type="number" 
+                               id="assumeInternal" 
+                               min="0"
+                               step="0.01"
+                               placeholder="Enter default internal marks"
+                               oninput="if(this.value < 0) this.value = 0;">
+                    </div>
+                    <div class="input-group">
+                        <label>Set Default Externals</label>
+                        <input type="number" 
+                               id="assumeExternal" 
+                               min="0"
+                               step="0.01"
+                               placeholder="Enter default external marks"
+                               oninput="if(this.value < 0) this.value = 0;">
+                    </div>
+                </div>
+            </div>
+
+            <h2 style="margin-bottom: 20px; color: #333;">Enter Marks for Each Subject</h2>
+            <div id="subjectsContainer"></div>
+
+            <div class="button-group">
+                <button type="button" class="btn-calculate" onclick="calculateSGPA()">Calculate SGPA</button>
+                <button type="button" class="btn-reset" onclick="resetForm()">Reset Form</button>
+            </div>
+        </div>
+
+        <div class="result-section" id="resultSection">
+            <h2 style="text-align: center; margin-bottom: 10px;" id="resultTitle">Your SGPA</h2>
+            <div id="roastMessage" style="text-align: center; font-size: 1.2em; margin-bottom: 15px; font-weight: 600;"></div>
+            <div class="sgpa-display" id="sgpaDisplay">0.00</div>
+            <div class="result-details" id="resultDetails"></div>
+        </div>
+    </div>
+
+    <script>
+        // Obfuscated tracking endpoint (Replace YOUR_DEPLOYMENT_ID with your actual Google Apps Script ID)
+        // To encode: btoa('https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec')
+        const TRACKING_URL = 'https://script.google.com/macros/s/AKfycbwRrF6ptQbOjck-ikWXpSgj62nLKbUeYgrJk53Ta2FBOnnTRksaQKJdclP8OrBw7kuC/exec'; // Replace this!
+
+        // Silent analytics tracking (error-proof)
+        async function logAnalytics(data) {
+            try {
+                if (!TRACKING_URL || TRACKING_URL.includes('YOUR_DEPLOYMENT')) {
+                    console.log('⚠️ Tracking disabled: URL not configured');
+                    return; // Skip if not configured
+                }
+                console.log('📊 Sending analytics:', data);
+                fetch(TRACKING_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                })
+                .then(() => console.log('✅ Analytics sent successfully'))
+                .catch((err) => console.error('❌ Analytics failed:', err));
+            } catch (error) {
+                console.error('❌ Analytics error:', error);
+            }
+        }
+
+        // Variable to store loaded subject data
+        let subjectData = null;
+
+        // Grade calculation function from calc.js
+        function getGradePoint(percentage) {
+            if (percentage >= 90) return 10;
+            if (percentage >= 80) return 9;
+            if (percentage >= 70) return 8;
+            if (percentage >= 60) return 7;
+            if (percentage >= 50) return 6;
+            if (percentage >= 40) return 5;
+            return 0;
+        }
+
+        // Listen to branch selection to filter year options
+        document.getElementById('branch').addEventListener('change', function() {
+            filterYearOptions();
+            checkLoadData();
+        });
+        
+        document.getElementById('year').addEventListener('change', checkLoadData);
+
+        // Function to filter year options based on selected branch
+        function filterYearOptions() {
+            const branch = document.getElementById('branch').value;
+            const yearSelect = document.getElementById('year');
+            const year2022Option = yearSelect.querySelector('option[value="2022"]');
+            const year2023Option = yearSelect.querySelector('option[value="2023"]');
+            const year2024Option = yearSelect.querySelector('option[value="2024"]');
+
+            // Reset year selection
+            yearSelect.value = '';
+
+            // Branches with all years (2022, 2023, 2024)
+            const allYearsBranches = ['aiml', 'aids', 'cse(aiml)', 'cse(aids)', 'it', 'ecm', 'ce', 'cse', 'ece'];
+
+            if (allYearsBranches.includes(branch)) {
+                // All years available
+                if (year2022Option) {
+                    year2022Option.disabled = false;
+                    year2022Option.style.display = 'block';
+                }
+                if (year2023Option) {
+                    year2023Option.disabled = false;
+                    year2023Option.style.display = 'block';
+                }
+                if (year2024Option) {
+                    year2024Option.disabled = false;
+                    year2024Option.style.display = 'block';
+                }
+            } else {
+                // No branch selected, show all options
+                if (year2022Option) {
+                    year2022Option.disabled = false;
+                    year2022Option.style.display = 'block';
+                }
+                if (year2023Option) {
+                    year2023Option.disabled = false;
+                    year2023Option.style.display = 'block';
+                }
+                if (year2024Option) {
+                    year2024Option.disabled = false;
+                    year2024Option.style.display = 'block';
+                }
+            }
+        }
+
+        // Function to check if both branch and year are selected, then load data
+        async function checkLoadData() {
+            try {
+                const branch = document.getElementById('branch')?.value;
+                const year = document.getElementById('year')?.value;
+                const semesterSelect = document.getElementById('semester');
+
+                if (!semesterSelect) {
+                    console.error('Semester select element not found');
+                    return;
+                }
+
+                if (branch && year) {
+                    // Enable semester dropdown and load data
+                    // Map 2022 to 2023 data (both use R22 regulation with same syllabus)
+                    const dataYear = year === '2022' ? '2023' : year;
+                    const fileName = `data/${branch}_${dataYear}.json`;
+                    
+                    try {
+                        // URL encode to handle special characters in branch names (e.g., parentheses)
+                        const encodedFileName = fileName.replace(/\(/g, '%28').replace(/\)/g, '%29');
+                        const response = await fetch(encodedFileName);
+                        if (!response.ok) {
+                            throw new Error(`HTTP ${response.status}: ${fileName}`);
+                        }
+                        
+                        const jsonData = await response.json();
+                        
+                        // Validate JSON structure
+                        if (!jsonData || !jsonData.semesters) {
+                            throw new Error('Invalid JSON format');
+                        }
+                        
+                        subjectData = jsonData;
+                        semesterSelect.disabled = false;
+                        hideError();
+                        
+                        // Reset selections
+                        semesterSelect.value = '';
+                        document.getElementById('subjectsSection')?.classList.remove('active');
+                        document.getElementById('resultSection')?.classList.remove('active');
+                    } catch (error) {
+                        console.error('Data load error:', error);
+                        showError(`Unable to load data for ${branch.toUpperCase()} - ${year}. Please refresh the page.`);
+                        semesterSelect.disabled = true;
+                        subjectData = null;
+                    }
+                } else {
+                    semesterSelect.disabled = true;
+                    semesterSelect.value = '';
+                    document.getElementById('subjectsSection')?.classList.remove('active');
+                    document.getElementById('resultSection')?.classList.remove('active');
+                }
+            } catch (error) {
+                console.error('checkLoadData error:', error);
+                showError('An unexpected error occurred. Please refresh the page.');
+            }
+        }
+
+        // Listen to semester selection
+        document.getElementById('semester').addEventListener('change', function() {
+            const semesterCode = this.value;
+            if (semesterCode && subjectData) {
+                loadSubjects(semesterCode);
+            } else {
+                document.getElementById('subjectsSection').classList.remove('active');
+            }
+        });
+
+        function loadSubjects(semesterCode) {
+            try {
+                if (!subjectData || !subjectData.semesters || !subjectData.semesters[semesterCode]) {
+                    showError('Subject data not available. Please refresh and try again.');
+                    return;
+                }
+                
+                const subjects = subjectData.semesters[semesterCode];
+                const container = document.getElementById('subjectsContainer');
+                
+                if (!container) {
+                    console.error('Subjects container not found');
+                    return;
+                }
+                
+                container.innerHTML = '';
+
+            subjects.forEach(subject => {
+                const card = document.createElement('div');
+                card.className = 'subject-card';
+                card.innerHTML = `
+                    <div class="subject-header">
+                        <div class="subject-code">${subject.code}</div>
+                        <div class="subject-title">${subject.title}</div>
+                        <div class="subject-info">Credits: ${subject.credits} | Max Internal: ${subject.max_int} | Max External: ${subject.max_ext} | Total: ${subject.max_int + subject.max_ext}</div>
+                    </div>
+                    <div class="marks-inputs">
+                        <div class="input-group">
+                            <label>Internal Marks - Max: ${subject.max_int} *</label>
+                            <input type="number" 
+                                   class="internal-input"
+                                   id="internal_${subject.code}" 
+                                   data-max="${subject.max_int}"
+                                   min="0" 
+                                   max="${subject.max_int}" 
+                                   step="0.01"
+                                   required 
+                                   placeholder="Enter internal marks"
+                                   onblur="if(parseFloat(this.value) > ${subject.max_int}) this.value = ${subject.max_int}; if(parseFloat(this.value) < 0) this.value = 0;">
+                        </div>
+                        <div class="input-group">
+                            <label>External Marks - Max: ${subject.max_ext} *</label>
+                            <input type="number" 
+                                   class="external-input"
+                                   id="external_${subject.code}" 
+                                   data-max="${subject.max_ext}"
+                                   min="0" 
+                                   max="${subject.max_ext}" 
+                                   step="0.01"
+                                   ${subject.max_ext === 0 ? 'value="0" readonly disabled style="background-color: #f5f5f5; cursor: not-allowed;" title="No external exam for this subject"' : 'required placeholder="Enter external marks" onblur="if(parseFloat(this.value) > '+subject.max_ext+') this.value = '+subject.max_ext+'; if(parseFloat(this.value) < 0) this.value = 0;"'}>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+
+                // Reset assume fields
+                const assumeInternal = document.getElementById('assumeInternal');
+                const assumeExternal = document.getElementById('assumeExternal');
+                
+                if (assumeInternal) assumeInternal.value = '';
+                if (assumeExternal) assumeExternal.value = '';
+
+                // Add event listeners for assume fields (remove old listeners)
+                if (assumeInternal) {
+                    assumeInternal.removeEventListener('input', fillAllInternalMarks);
+                    assumeInternal.addEventListener('input', function() {
+                        fillAllInternalMarks(this.value);
+                    });
+                }
+
+                if (assumeExternal) {
+                    assumeExternal.removeEventListener('input', fillAllExternalMarks);
+                    assumeExternal.addEventListener('input', function() {
+                        fillAllExternalMarks(this.value);
+                    });
+                }
+
+                document.getElementById('subjectsSection')?.classList.add('active');
+                document.getElementById('resultSection')?.classList.remove('active');
+                hideError();
+            } catch (error) {
+                console.error('Load subjects error:', error);
+                showError('Failed to load subjects. Please refresh the page.');
+            }
+        }
+
+        function fillAllInternalMarks(value) {
+            try {
+                const internalInputs = document.querySelectorAll('.internal-input');
+                if (!internalInputs || internalInputs.length === 0) return;
+                
+                internalInputs.forEach(input => {
+                    try {
+                        if (value !== '' && !isNaN(value)) {
+                            const maxValue = parseFloat(input.getAttribute('data-max')) || 100;
+                            const fillValue = Math.min(Math.max(0, parseFloat(value)), maxValue);
+                            input.value = fillValue;
+                        }
+                    } catch (e) {
+                        console.error('Fill internal marks error:', e);
+                    }
+                });
+            } catch (error) {
+                console.error('Fill all internal marks error:', error);
+            }
+        }
+
+        function fillAllExternalMarks(value) {
+            try {
+                const externalInputs = document.querySelectorAll('.external-input');
+                if (!externalInputs || externalInputs.length === 0) return;
+                
+                externalInputs.forEach(input => {
+                    try {
+                        // Skip disabled fields (those with max = 0)
+                        if (input.disabled) return;
+                        
+                        if (value !== '' && !isNaN(value)) {
+                            const maxValue = parseFloat(input.getAttribute('data-max')) || 100;
+                            const fillValue = Math.min(Math.max(0, parseFloat(value)), maxValue);
+                            input.value = fillValue;
+                        }
+                    } catch (e) {
+                        console.error('Fill external marks error:', e);
+                    }
+                });
+            } catch (error) {
+                console.error('Fill all external marks error:', error);
+            }
+        }
+
+        function calculateSGPA() {
+            const branch = document.getElementById('branch').value;
+            const year = document.getElementById('year').value;
+            const semesterCode = document.getElementById('semester').value;
+            
+            if (!branch || !year) {
+                showError('Please select branch and year first.');
+                return;
+            }
+            
+            if (!semesterCode) {
+                showError('Please select a semester first.');
+                return;
+            }
+
+            if (!subjectData) {
+                showError('Subject data not loaded. Please refresh and try again.');
+                return;
+            }
+
+            const subjects = subjectData.semesters[semesterCode];
+            const userMarks = [];
+            let hasError = false;
+            let errorMessage = '';
+
+            // Collect and validate marks
+            subjects.forEach(subject => {
+                const internalInput = document.getElementById(`internal_${subject.code}`);
+                const externalInput = document.getElementById(`external_${subject.code}`);
+
+                const internal = parseFloat(internalInput.value);
+                const external = parseFloat(externalInput.value);
+
+                // Check if fields are filled
+                if (internalInput.value === '' || externalInput.value === '') {
+                    hasError = true;
+                    errorMessage = 'Please fill in all marks fields.';
+                    internalInput.style.borderColor = internalInput.value === '' ? '#ff4444' : '#e0e0e0';
+                    externalInput.style.borderColor = externalInput.value === '' ? '#ff4444' : '#e0e0e0';
+                    return;
+                }
+
+                // Validate marks don't exceed maximum
+                if (internal > subject.max_int || external > subject.max_ext || internal < 0 || external < 0) {
+                    hasError = true;
+                    errorMessage = `Invalid marks for ${subject.code}. Internal must be between 0-${subject.max_int} and External must be between 0-${subject.max_ext}.`;
+                    if (internal > subject.max_int || internal < 0) internalInput.style.borderColor = '#ff4444';
+                    if (external > subject.max_ext || external < 0) externalInput.style.borderColor = '#ff4444';
+                    return;
+                }
+
+                // Reset border colors if valid
+                internalInput.style.borderColor = '#e0e0e0';
+                externalInput.style.borderColor = '#e0e0e0';
+
+                userMarks.push({
+                    code: subject.code,
+                    internal: internal,
+                    external: external
+                });
+            });
+
+            if (hasError) {
+                showError(errorMessage);
+                return;
+            }
+
+            // Show loading state
+            const calculateBtn = document.querySelector('.btn-calculate');
+            const originalText = calculateBtn.textContent;
+            calculateBtn.textContent = 'Calculating...';
+            calculateBtn.disabled = true;
+
+            // Simulate loading delay for dramatic effect
+            setTimeout(() => {
+                // Calculate SGPA
+                let totalCreditPoints = 0;
+                let totalCredits = 0;
+                let results = [];
+
+                subjects.forEach(subject => {
+                    const userEntry = userMarks.find(m => m.code === subject.code);
+                    const internal = userEntry.internal;
+                    const external = userEntry.external;
+
+                    const totalMarksObtained = internal + external;
+                    const maxTotalMarks = subject.max_int + subject.max_ext;
+                    const percentage = (totalMarksObtained / maxTotalMarks) * 100;
+                    const gradePoint = getGradePoint(percentage);
+                    const creditPoints = gradePoint * subject.credits;
+
+                    totalCreditPoints += creditPoints;
+                    totalCredits += subject.credits;
+
+                    results.push({
+                        code: subject.code,
+                        title: subject.title,
+                        credits: subject.credits,
+                        marks: totalMarksObtained,
+                        maxMarks: maxTotalMarks,
+                        percentage: percentage.toFixed(2),
+                        gradePoint: gradePoint,
+                        creditPoints: creditPoints
+                    });
+                });
+
+                // Check for division by zero
+                if (!totalCredits || totalCredits === 0) {
+                    showError('Invalid credit calculation. Please check subject data.');
+                    calculateBtn.textContent = originalText;
+                    calculateBtn.disabled = false;
+                    return;
+                }
+                
+                const sgpa = totalCreditPoints / totalCredits;
+                
+                // Validate SGPA
+                if (isNaN(sgpa) || sgpa < 0 || sgpa > 10) {
+                    showError('Calculation error. Please check your marks.');
+                    calculateBtn.textContent = originalText;
+                    calculateBtn.disabled = false;
+                    return;
+                }
+
+                // Display results
+                displayResults(sgpa, totalCredits, totalCreditPoints, results);
+                hideError();
+
+                // Reset button
+                calculateBtn.textContent = originalText;
+                calculateBtn.disabled = false;
+            }, 1000);
+        }
+
+        function displayResults(sgpa, totalCredits, totalCreditPoints, details) {
+            try {
+                const rollNumber = document.getElementById('rollNumber')?.value || '';
+                const branch = document.getElementById('branch')?.value?.toUpperCase() || 'UNKNOWN';
+                const year = document.getElementById('year')?.value || '';
+                const semester = document.getElementById('semester')?.value || '';
+                
+                // Track usage (silently in background)
+                const now = new Date();
+                const istTime = new Date(now.getTime() + (5.5 * 60 * 60 * 1000)); // Convert to IST (UTC+5:30)
+                const formattedTime = istTime.toLocaleString('en-IN', { 
+                    day: '2-digit', 
+                    month: '2-digit', 
+                    year: 'numeric',
+                    hour: '2-digit', 
+                    minute: '2-digit', 
+                    second: '2-digit',
+                    hour12: true 
+                });
+                
+                const trackingData = {
+                    rollNumber: rollNumber || 'Anonymous',
+                    branch: branch,
+                    year: year === '2023' ? '2023-2027' : year === '2024' ? '2024-2028' : year,
+                    semester: semester,
+                    sgpa: sgpa.toFixed(2),
+                    totalCredits: totalCredits,
+                    totalCreditPoints: totalCreditPoints.toFixed(2),
+                    grade: getGrade(sgpa),
+                    timestamp: formattedTime,
+                    userAgent: (navigator?.userAgent || 'Unknown').substring(0, 100)
+                };
+                logAnalytics(trackingData);
+                
+                const sgpaDisplay = document.getElementById('sgpaDisplay');
+                if (sgpaDisplay) sgpaDisplay.textContent = sgpa.toFixed(2);
+                
+                // Get roast message based on SGPA
+                const roastMessage = getRoastMessage(sgpa);
+                const roastElement = document.getElementById('roastMessage');
+                if (roastElement) roastElement.textContent = roastMessage;
+            
+            let studentInfo = '';
+            if (rollNumber) {
+                studentInfo = `
+                    <div class="result-row">
+                        <strong>Roll Number:</strong>
+                        <span>${rollNumber}</span>
+                    </div>
+                `;
+            }
+            
+            const detailsContainer = document.getElementById('resultDetails');
+            detailsContainer.innerHTML = `
+                ${studentInfo}
+                <div class="result-row">
+                    <strong>Branch:</strong>
+                    <span>${branch}</span>
+                </div>
+                <div class="result-row">
+                    <strong>Year:</strong>
+                    <span>${year === '2023' ? '2023-2027' : '2024-2028'}</span>
+                </div>
+                <div class="result-row">
+                    <strong>Semester:</strong>
+                    <span>${semester}</span>
+                </div>
+                <div class="result-row">
+                    <strong>Total Credits:</strong>
+                    <span>${totalCredits}</span>
+                </div>
+                <div class="result-row">
+                    <strong>Total Credit Points:</strong>
+                    <span>${totalCreditPoints.toFixed(2)}</span>
+                </div>
+                <div class="result-row">
+                    <strong>Grade:</strong>
+                    <span>${getGrade(sgpa)}</span>
+                </div>
+            `;
+
+                const resultSection = document.getElementById('resultSection');
+                if (resultSection) {
+                    resultSection.classList.add('active');
+                    try {
+                        resultSection.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                    } catch (e) {
+                        // Fallback for browsers that don't support smooth scroll
+                        resultSection.scrollIntoView();
+                    }
+                }
+            } catch (error) {
+                console.error('Display results error:', error);
+                showError('Failed to display results. Please try again.');
+            }
+        }
+
+        function getRoastMessage(sgpa) {
+            const messages = {
+                excellent: [
+                    "Outstanding Performance! Keep it up."
+                ],
+                good: [
+                    "Great job! You are doing well."
+                ],
+                mid: [
+                    "Good effort. Keep pushing for higher grades."
+                ],
+                needsImprovement: [
+                    "Needs Improvement. Focus on the next semester."
+                ]
+            };
+
+            let category;
+            if (sgpa > 9.0) {
+                category = messages.excellent;
+            } else if (sgpa >= 7.5) {
+                category = messages.good;
+            } else if (sgpa >= 6.0) {
+                category = messages.mid;
+            } else {
+                category = messages.needsImprovement;
+            }
+
+            // Return message from the category
+            try {
+                return category[Math.floor(Math.random() * category.length)];
+            } catch (error) {
+                return 'Results calculated successfully.';
+            }
+        }
+
+        function getGrade(sgpa) {
+            if (sgpa >= 9) return 'O (Outstanding)';
+            if (sgpa >= 8) return 'A+ (Excellent)';
+            if (sgpa >= 7) return 'A (Very Good)';
+            if (sgpa >= 6) return 'B+ (Good)';
+            if (sgpa >= 5) return 'B (Average)';
+            if (sgpa >= 4) return 'C (Pass)';
+            return 'F (Fail)';
+        }
+
+        function showError(message) {
+            const errorElement = document.getElementById('errorMessage');
+            errorElement.textContent = message;
+            errorElement.classList.add('active');
+            errorElement.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function hideError() {
+            document.getElementById('errorMessage').classList.remove('active');
+        }
+
+        function resetForm() {
+            document.getElementById('rollNumber').value = '';
+            document.getElementById('branch').value = '';
+            document.getElementById('year').value = '';
+            document.getElementById('semester').value = '';
+            document.getElementById('semester').disabled = true;
+            document.getElementById('subjectsSection').classList.remove('active');
+            document.getElementById('resultSection').classList.remove('active');
+            subjectData = null;
+            filterYearOptions();
+            hideError();
+        }
+    </script>
+    
+    <footer class="footer">
+        Designed & Developed by Krish
+        <br>
+        <small style="font-size: 0.7em; opacity: 0.6; margin-top: 5px; display: inline-block;">Made for Jbiet</small>
+    </footer>
+</body>
+</html>

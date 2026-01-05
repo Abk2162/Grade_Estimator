@@ -1,0 +1,83 @@
+{
+  "branch": "ECM",
+  "semesters": {
+    "1-1": [
+      { "code": "M110A", "title": "Matrices and Multiple Integrals", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M110D", "title": "Engineering Chemistry", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M110C", "title": "English", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M115B", "title": "Programming for Problem Solving", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M1171", "title": "Elements of Electronics and Computer Engineering", "credits": 1, "max_int": 50, "max_ext": 0 },
+      { "code": "M1103", "title": "English Language and Communication Skills Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1102", "title": "Chemistry Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1151", "title": "Programming for Problem Solving Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1132", "title": "Computer Aided Engineering Graphics", "credits": 2.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "1-2": [
+      { "code": "M120A", "title": "Differential Equations and Vector Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M120B", "title": "Applied Physics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M122A", "title": "Basic Electrical Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M124A", "title": "Basic Electronics Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M1201", "title": "Physics Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1221", "title": "Basic Electrical Engineering Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1241", "title": "Basic Electronics Engineering Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1231", "title": "Engineering Workshop and Digital fabrication Practices", "credits": 2.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "2-1": [
+      { "code": "M210A", "title": "Probability and Statistics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M217A", "title": "Switching Theory and Logic Design", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M217B", "title": "Analog Electronics", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M215A", "title": "Data Structures", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M217C", "title": "Computer Organization", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M2171", "title": "Analog Electronics Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2152", "title": "Data Structures Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2173", "title": "Internship-1", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "2-2": [
+      { "code": "M2219A", "title": "Pulse and Digital Circuits", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M226A", "title": "Object Oriented Programming through Java", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M225A", "title": "Operating Systems", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M225B", "title": "Design and Analysis of Algorithms", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M2219C", "title": "Analog Communications", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M2272", "title": "Pulse and Digital Circuits Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2261", "title": "Object Oriented Programming through Java Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M2252", "title": "Operating Systems Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-1": [
+      { "code": "BTECME1", "title": "Professional Elective - I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECMO1", "title": "Open Elective - I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M316B", "title": "Database Management Systems", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M315A", "title": "Python Programming", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M327B", "title": "Linear and Digital IC Applications", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M3151", "title": "Python Programming Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M3271", "title": "Linear and Digital IC Applications Laboratory", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3173", "title": "Internship-2", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "3-2": [
+      { "code": "M32EA", "title": "Business Economics & Financial Analysis", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECME2", "title": "Professional Elective - II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECME3", "title": "Professional Elective - III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECMO2", "title": "Open Elective - II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M324A", "title": "Microprocessors and Microcontrollers", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M3241", "title": "Microprocessors and Microcontrollers Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3162", "title": "Database Management Systems lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M3201", "title": "Life Skills and Professional Skills Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-1": [
+      { "code": "BTECME4", "title": "Professional Elective - IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECME5", "title": "Professional Elective - V", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECMO3", "title": "Open Elective - III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M416C", "title": "Object Oriented Analysis and Design", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M417A", "title": "Internet of Things", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M4172", "title": "Industry Oriented Mini Project", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "M4173", "title": "Major Project Phase-I", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "M4164", "title": "Object Oriented Analysis and Design Lab", "credits": 1, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-2": [
+      { "code": "BTECME6", "title": "Professional Elective - VI", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECMO4", "title": "Open Elective - IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M425C", "title": "Cloud Computing", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M4271", "title": "Major Project Phase-II", "credits": 10, "max_int": 40, "max_ext": 60 },
+      { "code": "M4272", "title": "Seminar", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ]
+  }
+}

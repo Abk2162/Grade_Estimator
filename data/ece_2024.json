@@ -1,0 +1,83 @@
+{
+  "branch": "ECE",
+  "semesters": {
+    "1-1": [
+      { "code": "M110A", "title": "Matrices and Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M110D", "title": "Engineering Chemistry", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M110C", "title": "English For Skill Enhancement", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M115B", "title": "Programming for Problem Solving", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M1141", "title": "Elements of Electronics and Communication", "credits": 1, "max_int": 50, "max_ext": 0 },
+      { "code": "M1103", "title": "English Language and Communication Skills Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1102", "title": "Chemistry Laboratory", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1151", "title": "Programming for Problem Solving Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1132", "title": "Computer Aided Engineering Graphics", "credits": 2.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "1-2": [
+      { "code": "M120A", "title": "Differential Equations and Vector Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M120B", "title": "Applied Physics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M122A", "title": "Basic Electrical Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M124A", "title": "Basic Electronics Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M1201", "title": "Physics Laboratory", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1221", "title": "Basic Electrical Engineering LAB", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1241", "title": "Basic Electronics Engineering LAB", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1231", "title": "Engineering Workshop and Digital fabrication Practices", "credits": 2.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "2-1": [
+      { "code": "M210B", "title": "Fourier and Complex Variables", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M212D", "title": "Network Analysis", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M214A", "title": "Analog Circuits", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M214B", "title": "Signals and Systems", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M214C", "title": "Probability Theory and Stochastic Process", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M2123", "title": "Network Analysis lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2141", "title": "Analog Circuits Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2142", "title": "Basic simulation Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2143", "title": "Internship-1", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "2-2": [
+      { "code": "M224G", "title": "Linear Control Systems", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M224E", "title": "Analog and Digital Communications", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M224B", "title": "Electromagnetic waves and Transmission Lines", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M224F", "title": "Digital Electronics", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M224D", "title": "Integrated Circuit and Applications", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M2241", "title": "Analog and Digital Communications Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2244", "title": "Digital Electronics Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2243", "title": "IC Application Lab", "credits": 1, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-1": [
+      { "code": "M31EA", "title": "Business Economics and Financial Analysis", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEE1", "title": "PE-1", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEO1", "title": "OE-1", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M314A", "title": "Microprocessors and Microcontrollers", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M314B", "title": "Digital Signal Processing", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M3142", "title": "Microprocessors and Microcontrollers lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3141", "title": "DSP Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3143", "title": "Internship-2", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "3-2": [
+      { "code": "BTECEE2", "title": "PE-II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEE3", "title": "PE-III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEO2", "title": "OE-II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M324B", "title": "VLSI Design", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M324C", "title": "Computer Networks", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M3241", "title": "VLSI Design Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3201", "title": "Life Skills and Professional Skills", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-1": [
+      { "code": "BTECEE4", "title": "PE-IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEE5", "title": "PE-V", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEO3", "title": "OE-III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M414A", "title": "Microwave Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M414C", "title": "Antenna and wave propagation", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M4141", "title": "Microwave Engineering Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M4142", "title": "Industry oriented Mini Project", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "M4143", "title": "Major Project Stage-I", "credits": 2, "max_int": 50, "max_ext": 0 }
+    ],
+    "4-2": [
+      { "code": "BTECEE6", "title": "PE-VI", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEO4", "title": "OE-IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M424A", "title": "5G and beyond Communications", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M4242", "title": "Seminar", "credits": 1, "max_int": 50, "max_ext": 0 },
+      { "code": "M4241", "title": "Major Project Phase -II", "credits": 10, "max_int": 40, "max_ext": 60 }
+    ]
+  }
+}

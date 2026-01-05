@@ -1,0 +1,81 @@
+{
+  "branch": "IT (R22)",
+  "semesters": {
+    "1-1": [
+      { "code": "L110B", "title": "English", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L110A", "title": "Differential Equations and Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L110C", "title": "Applied Physics", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L115A", "title": "Programming for Problem Solving", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L1102", "title": "Physics Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1101", "title": "English Language and Communication Skills Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1151", "title": "Programming for Problem Solving Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "1-2": [
+      { "code": "L120D", "title": "Engineering Chemistry", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L120A", "title": "Linear Algebra and Advanced Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L112A", "title": "Basic Electrical and Electronics Engineering", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L1232", "title": "Engineering and IT Workshop", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L1231", "title": "Engineering Drawing", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L1203", "title": "Chemistry Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1221", "title": "Basic Electrical and Electronics Engineering Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "2-1": [
+      { "code": "L210C", "title": "Mathematical Foundations of Computer Science", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L210A", "title": "Probability and Statistics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L216A", "title": "Data Structures using C", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L215E", "title": "Operating Systems", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L215C", "title": "Computer Networks", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L2161", "title": "Data Structures lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L2154", "title": "Operating Systems and Computer Networks Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L2163", "title": "Internship-I", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "2-2": [
+      { "code": "L225E", "title": "Software Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L224F", "title": "Digital Logic Design and Computer Organization", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L225F", "title": "Python Programming", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L225C", "title": "Design and Analysis of Algorithms", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L226B", "title": "Database Management System", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L226C", "title": "Automata and Compiler Design", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L2252", "title": "Python Programming Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L2261", "title": "Database Management System Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-1": [
+      { "code": "L31EA", "title": "Business Economics And Financial Analysis", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L316A", "title": "Object Oriented Programming through Java", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L316B", "title": "Data science through Python", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTITE1", "title": "Professional Elective-I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTITO1", "title": "Open Elective-I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L3161", "title": "OOP through Java lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L3162", "title": "Data science through Python Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L3163", "title": "Internship-II", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "3-2": [
+      { "code": "L325B", "title": "Web Technologies", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L326A", "title": "Linux Programming", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTITE2", "title": "Professional Elective -II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTITE3", "title": "Professional Elective -III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTITO2", "title": "Open Elective -II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTITO3", "title": "Open Elective -III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L3252", "title": "Web Technologies Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L3261", "title": "Linux Programming Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L3201", "title": "Life Skills and Professional Skills Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-1": [
+      { "code": "L416A", "title": "Data Analytics Using R", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L416B", "title": "Data Warehousing and Data Mining", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTITE4", "title": "Professional Elective -IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTITE5", "title": "Professional Elective -V", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTITO4", "title": "Open Elective -IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L4161", "title": "Data Analytics Using R Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L4162", "title": "Data Mining Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L4163", "title": "Mini Project", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "L4164", "title": "Major Project Phase-I", "credits": 2, "max_int": 50, "max_ext": 0 }
+    ],
+    "4-2": [
+      { "code": "BTITE6", "title": "Professional Elective -VI", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTITO5", "title": "Open Elective -V", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L4262", "title": "Major Project Phase-II", "credits": 8, "max_int": 40, "max_ext": 60 },
+      { "code": "L4261", "title": "Seminar", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ]
+  }
+}

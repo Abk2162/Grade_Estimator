@@ -1,0 +1,84 @@
+{
+  "branch": "AI & ML",
+  "semesters": {
+    "1-1": [
+      { "code": "M110A", "title": "Matrices and Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M110B", "title": "Applied Physics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M112A", "title": "Basic Electrical Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M115A", "title": "Elements of Computer Science & Engineering", "credits": 1, "max_int": 50, "max_ext": 0 },
+      { "code": "M115B", "title": "Programming for Problem Solving", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M1101", "title": "Physics Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1121", "title": "Basic Electrical Engineering Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1151", "title": "Programming for Problem Solving Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1131", "title": "Engineering workshop and digital fabrication", "credits": 2.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "1-2": [
+      { "code": "M120A", "title": "Differential Equations and Vector Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M120D", "title": "Engineering Chemistry", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M120C", "title": "English for Skill Enhancement", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M125B", "title": "Python Programming", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M1251", "title": "Python Programming Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1232", "title": "Computer Aided Engineering Graphics", "credits": 2.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M1203", "title": "English Language & Communication Skills Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1202", "title": "Chemistry Lab", "credits": 1, "max_int": 40, "max_ext": 60 }
+    ],
+    "2-1": [
+      { "code": "M210A", "title": "Probability and Statistics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M215D", "title": "Computer Organization and Architecture", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M216A", "title": "Object Oriented Programming Concepts with Java", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M21AA", "title": "Data structure using python", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M225F", "title": "Operating Systems & its applications", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M2161", "title": "Object Oriented Programming Concepts with Java Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M21A1", "title": "Data structure using python Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2252", "title": "Operating Systems & its Applications Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M21A3", "title": "Internship I", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "2-2": [
+      { "code": "M220C", "title": "Essential Mathematics For Machine Learning And Data Science", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M226D", "title": "Database Management Systems", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M22AA", "title": "Artificial Intelligence and its applications", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M225C", "title": "Design and Analysis of Algorithms", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M226C", "title": "Software Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M2263", "title": "Software Engineering Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M2262", "title": "Database Management Systems Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M22A1", "title": "Skill Development using Prolog", "credits": 1, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-1": [
+      { "code": "M31EA", "title": "Business Economics and Financial Analysis", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M315H", "title": "Automata and Compiler Design", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M31AB", "title": "Machine Learning", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSME1", "title": "Professional Elective – I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSMO1", "title": "Open Elective – I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M31A2", "title": "Machine Learning Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "-", "title": "Skill Development Program using UI Design-Flutter", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M31A3", "title": "Internship - II", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "M3101", "title": "Life Skills and Professional Skills Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-2": [
+      { "code": "M32AA", "title": "Deep Learning", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M32AC", "title": "Full Stack Development", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSME2", "title": "Professional Elective - II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSME3", "title": "Professional Elective - III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSMO2", "title": "Open Elective – II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M32A1", "title": "Deep Learning Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M32A3", "title": "Full Stack Development Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-1": [
+      { "code": "M415B", "title": "Natural Language Processing", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M415E", "title": "Information Security", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSME4", "title": "Professional Elective - IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSME5", "title": "Professional Elective - V", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSMO3", "title": "Open Elective – III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M4154", "title": "Natural Language Processing Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M41A2", "title": "Industry Oriented Mini Project", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "M41A3", "title": "Major Project Stage – I", "credits": 2, "max_int": 50, "max_ext": 0 }
+    ],
+    "4-2": [
+      { "code": "M42AB", "title": "Augmented Reality & Virtual Reality", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSME6", "title": "Professional Elective - VI", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSMO4", "title": "Open Elective – IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M42A1", "title": "Project Stage – II", "credits": 10, "max_int": 40, "max_ext": 60 },
+      { "code": "M42A2", "title": "Seminar", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ]
+  }
+}

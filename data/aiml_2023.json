@@ -1,0 +1,80 @@
+{
+  "branch": "AI & ML (R22)",
+  "semesters": {
+    "1-1": [
+      { "code": "L110A", "title": "Differential Equations and Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L110D", "title": "Engineering Chemistry", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L112A", "title": "Basic Electrical and Electronics Engineering", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L1133", "title": "Engineering Workshop and Manufacturing Practices", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L1131", "title": "Engineering Drawing", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L1103", "title": "Chemistry Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1121", "title": "Basic Electrical and Electronics Engineering Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "1-2": [
+      { "code": "L120A", "title": "Linear Algebra and Advanced Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L120B", "title": "English", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L120C", "title": "Applied Physics", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L125A", "title": "Programming for Problem Solving", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L1202", "title": "Physics Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1201", "title": "English Language and Communication Skills Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1251", "title": "Programming for Problem Solving Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "2-1": [
+      { "code": "L210A", "title": "Probability and Statistics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L216A", "title": "Data Structures using C", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L216C", "title": "Database Management Systems", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L215D", "title": "Artificial Intelligence and its applications", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L216D", "title": "Computer Networks", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L2152", "title": "Database Management Systems Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L2161", "title": "Data Structures Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L21A3", "title": "Internship - I", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "2-2": [
+      { "code": "L220B", "title": "Mathematics for Machine Learning and Data Science", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L224E", "title": "Digital Image Processing", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L225F", "title": "Python Programming", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L226D", "title": "Data Warehousing and Data Mining", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L225C", "title": "Design and Analysis of Algorithms", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L22AA", "title": "Machine Learning", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L2252", "title": "Python Programming Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L22A1", "title": "Machine Learning Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-1": [
+      { "code": "L31EA", "title": "Business Economics and Financial Analysis", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L315D", "title": "Software Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L31AB", "title": "Deep Learning", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTAIME1", "title": "Professional Elective - I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTAIMO1", "title": "Open Elective - I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L31A2", "title": "Deep Learning Lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L3152", "title": "Software Engineering lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L31A3", "title": "Internship - II", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "3-2": [
+      { "code": "L32DA", "title": "Data Science Through R", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L326B", "title": "Automata and Compiler Design", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTAIME2", "title": "Professional Elective - II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTAIME3", "title": "Professional Elective - III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTAIMO2", "title": "Open Elective - II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTAIMO3", "title": "Open Elective - III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L32D2", "title": "Data Science Through R Lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L3201", "title": "Life Skills and Professional Skills Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-1": [
+      { "code": "L41AA", "title": "Reinforcement Learning", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L415B", "title": "Computer Vision", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTAIME4", "title": "Professional Elective - IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTAIME5", "title": "Professional Elective - V", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTAIMO4", "title": "Open Elective - IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L41A1", "title": "Reinforcement Learning Lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L4156", "title": "Computer Vision Lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L41A2", "title": "Industry Oriented Mini Project", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "L41A3", "title": "Project Stage - I", "credits": 2, "max_int": 100, "max_ext": 0 }
+    ],
+    "4-2": [
+      { "code": "BTAIME6", "title": "Professional Elective - VI", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTAIMO5", "title": "Open Elective - V", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L42A1", "title": "Seminar", "credits": 1, "max_int": 50, "max_ext": 0 },
+      { "code": "L42A2", "title": "Project Stage - II", "credits": 8, "max_int": 40, "max_ext": 60 }
+    ]
+  }
+}

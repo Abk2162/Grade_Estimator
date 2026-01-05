@@ -1,0 +1,82 @@
+{
+  "branch": "CE (R22)",
+  "semesters": {
+    "1-1": [
+      { "code": "L110A", "title": "Differential Equations and Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L110D", "title": "Engineering Chemistry", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L112B", "title": "Fundamentals of Electrical circuits and Electronic Devices", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L113A", "title": "Engineering Mechanics", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L1131", "title": "Engineering Drawing", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L1103", "title": "Chemistry Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1133", "title": "Workshop/ Manufacturing Practices", "credits": 3, "max_int": 40, "max_ext": 60 }
+    ],
+    "1-2": [
+      { "code": "L120A", "title": "Linear Algebra and Advanced Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L120E", "title": "Engineering Physics", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L120B", "title": "English", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L125A", "title": "Programming for Problem Solving", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L1202", "title": "Physics Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1201", "title": "English Language and Communication Skills Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1251", "title": "Programming for Problem Solving Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "2-1": [
+      { "code": "L210A", "title": "Probability and Statistics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L211A", "title": "Surveying", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L211B", "title": "Building Materials, Construction and Services", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L211C", "title": "Strength of Materials", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L211D", "title": "Fluid Mechanics", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L211E", "title": "Engineering Geology", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L2111", "title": "Surveying Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L2112", "title": "Strength of Materials Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L2113", "title": "Internship", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "2-2": [
+      { "code": "L22EA", "title": "Business Economics and Financial Analysis", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L220A", "title": "Numerical Techniques", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L221A", "title": "Hydraulics and Hydraulic Machinery", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L221B", "title": "Strength of Materials - II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L221C", "title": "Concrete Technology", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L221D", "title": "Structural Analysis - I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L2211", "title": "Concrete Technology Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L2212", "title": "Fluid Mechanics and Hydraulic Machinery Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L2213", "title": "Computer-Aided Civil Engineering Drawing", "credits": 1, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-1": [
+      { "code": "L311A", "title": "Geotechnical Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L311B", "title": "Structural Engineering –I (RCC)", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L311C", "title": "Environmental Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCEE1", "title": "PE-1", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCEO1", "title": "OE-1", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L3111", "title": "Geotechnical Engineering Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L3112", "title": "Environmental Engineering Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L3113", "title": "Internship", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "3-2": [
+      { "code": "L321A", "title": "Transportation Engineering", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L321B", "title": "Foundation Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCEE2", "title": "PE-2", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCEE3", "title": "PE-3", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCEO2", "title": "OE-2", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCEO3", "title": "OE-3", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L3211", "title": "Transportation Engineering Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L3201", "title": "Life Skills and Professional Skills", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-1": [
+      { "code": "L411A", "title": "Energy Science & Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L411B", "title": "Structural Engineering – II (Steel)", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L411C", "title": "Hydrology and Water Resources Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCEE4", "title": "PE-4", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCEE5", "title": "Mandatory MOOC (PE-5)", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCEO4", "title": "OE-4", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L4111", "title": "Computer-Aided Design and Drafting Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L4112", "title": "Mini Project", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "L4113", "title": "Project Stage-I", "credits": 2, "max_int": 100, "max_ext": 0 }
+    ],
+    "4-2": [
+      { "code": "BTCEE6", "title": "PE-6", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCEO5", "title": "OE-5", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L4211", "title": "Seminar", "credits": 1, "max_int": 50, "max_ext": 0 },
+      { "code": "L4212", "title": "Project Stage 2", "credits": 8, "max_int": 40, "max_ext": 60 }
+    ]
+  }
+}

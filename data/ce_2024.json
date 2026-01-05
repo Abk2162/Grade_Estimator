@@ -1,0 +1,83 @@
+{
+  "branch": "CE",
+  "semesters": {
+    "1-1": [
+      { "code": "M110A", "title": "Matrices And Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M110B", "title": "Applied Physics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M112A", "title": "Basic Electrical Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M1111", "title": "Elements of Civil Engineering", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M115B", "title": "Programming For Problem Solving", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M1101", "title": "Physics Laboratory", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1121", "title": "Basic Electrical Engineering Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1151", "title": "Programming for Problem Solving Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1131", "title": "Engineering Workshop and Digital Fabrication", "credits": 2.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "1-2": [
+      { "code": "M120A", "title": "Differential Equations and Vector Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M120D", "title": "Engineering Chemistry", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M120C", "title": "English For Skill Enhancement", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M123A", "title": "Engineering Mechanics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M1232", "title": "Computer Aided Engineering Graphics", "credits": 2.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M1203", "title": "English Language and Communication Skills Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1202", "title": "Chemistry Laboratory", "credits": 1, "max_int": 40, "max_ext": 60 }
+    ],
+    "2-1": [
+      { "code": "M210A", "title": "Probability and Statistics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M211A", "title": "Engineering Geology", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "M211B", "title": "Fluid Mechanics", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M211C", "title": "Strength of Materials - I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M211D", "title": "Surveying", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M211E", "title": "Building Materials and Construction Technology", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "M2111", "title": "Strength of Materials Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2112", "title": "Surveying Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2113", "title": "Internship", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "2-2": [
+      { "code": "M221A", "title": "Structural Analysis - I", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M221B", "title": "Hydraulics and Hydraulics Machinery", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M221C", "title": "Strength of Materials – II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M221D", "title": "Concrete Technology", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M221E", "title": "Energy Sciences & Engineering", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M2211", "title": "Fluid Mechanics and Hydraulics Machinery Laboratory", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2212", "title": "Concrete Technology Laboratory", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M2213", "title": "Computer-Aided Civil Engineering Drawing", "credits": 1, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-1": [
+      { "code": "M31EA", "title": "Business Economics & Financial Analysis", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "BT31CEE1", "title": "Professional Elective–1", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BT31CEO1", "title": "Open Elective–1", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M311A", "title": "Geotechnical Engineering", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M311B", "title": "Structural Engineering -I (RCC)", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M3111", "title": "Geotechnical Engineering Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3112", "title": "Computer Aided Design Laboratory", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3101", "title": "Life Skills and Professional Skills Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-2": [
+      { "code": "BT32CEE2", "title": "Professional Elective–2", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BT32CEP3", "title": "Professional Elective -3", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BT32CEO2", "title": "Open Elective–2", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M321A", "title": "Transportation Engineering", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M321B", "title": "Environmental Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M3211", "title": "Environmental Engineering Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3212", "title": "Transportation Engineering Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3213", "title": "Internship", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "4-1": [
+      { "code": "BT41CEE4", "title": "Professional Elective–4", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BT41CEE5", "title": "Professional Elective–5", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BT41CEO3", "title": "Open Elective–3", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M411A", "title": "Structural Engineering - 2 [Steel]", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M411B", "title": "Hydrology & Water Resources Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M4112", "title": "Industry Oriented Mini Project", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "M4113", "title": "Major Project Phase-I", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "M4111", "title": "Civil Engineering Software Laboratory", "credits": 1, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-2": [
+      { "code": "BT41CEE4", "title": "Professional Elective–6", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BT42CEO4", "title": "Open Elective–4", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M421A", "title": "Estimation Costing and Project Management", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M4211", "title": "Major Project Phase-II", "credits": 10, "max_int": 40, "max_ext": 60 },
+      { "code": "M4212", "title": "Seminar", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ]
+  }
+}

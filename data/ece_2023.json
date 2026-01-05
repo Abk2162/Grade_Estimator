@@ -1,0 +1,89 @@
+{
+  "branch": "ECE",
+  "semesters": {
+    "1-1": [
+      { "code": "L110A", "title": "Differential Equations and Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L110D", "title": "Engineering Chemistry", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L12A", "title": "Basic Electrical and Electronics Engineering", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L1133", "title": "Engineering Workshop & Manufacturing practices", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L1131", "title": "Engineering Drawing", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L1103", "title": "Chemistry Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1121", "title": "Basic Electrical and Electronics Engineering lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L11M1", "title": "Functional English (Audit course -I)", "credits": 0, "max_int": 40, "max_ext": 60 }
+    ],
+    "1-2": [
+      { "code": "L120A", "title": "Linear Algebra and Advanced Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L120C", "title": "Applied Physics", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L120B", "title": "English", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L125A", "title": "Programming for Problem Solving", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L1202", "title": "Physics Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1201", "title": "English Language and Communication Skills Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L1251", "title": "Programming for Problem Solving Lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L12M2", "title": "Human Values and Professional Ethics (Audit course -II)", "credits": 0, "max_int": 40, "max_ext": 60 }
+    ],
+    "2-1": [
+      { "code": "L210B", "title": "Integral Transforms", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L214A", "title": "Analog Circuits", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L212E", "title": "Network Analysis", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L214B", "title": "Signals and Systems", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L214C", "title": "Probability Theory and Stochastic Theory", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L2124", "title": "Network Analysis lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L2141", "title": "Analog Circuits Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L2142", "title": "Basic simulation Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "L2143", "title": "Internship -I", "credits": 1, "max_int": 50, "max_ext": 0 },
+      { "code": "L21M1", "title": "Gender Sensitization (Mandatory Course-I)", "credits": 0, "max_int": 40, "max_ext": 60 }
+    ],
+    "2-2": [
+      { "code": "L220A", "title": "Complex Variables and Special Functions", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L224A", "title": "Analog and Digital Communications", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L224B", "title": "Electromagnetic waves and Transmission Lines", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L224C", "title": "Digital Electronics", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L224D", "title": "Integrated Circuit and Applications", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L2241", "title": "Analog and Digital Communications Lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L2242", "title": "Digital Electronics Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L2243", "title": "IC and application Lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L22M2", "title": "Environmental Science (Mandatory Course-II)", "credits": 0, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-1": [
+      { "code": "L31EA", "title": "Business Economics And Financial Analysis", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L314A", "title": "Microprocessors and Microcontrollers", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L314B", "title": "Digital Signal Processing", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEE1", "title": "PE-1", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEO1", "title": "OE-1", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L3141", "title": "DSP Lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L3142", "title": "Microprocessors and Microcontrollers lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L3143", "title": "Internship-II", "credits": 1, "max_int": 50, "max_ext": 0 },
+      { "code": "L31M1", "title": "Artificial Intelligence (Mandatory Course -III)", "credits": 0, "max_int": 40, "max_ext": 60 },
+      { "code": "L31T1", "title": "Employability skills (Audit course -III)", "credits": 0, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-2": [
+      { "code": "L324A", "title": "VLSI Design", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L324B", "title": "Antenna and wave propagation", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEE2", "title": "PE-2", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEE3", "title": "PE-3", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEO2", "title": "OE-2", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEO3", "title": "OE-3", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L3241", "title": "VLSI Design Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "L3201", "title": "Life Skills and Professional Skills", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L32M2", "title": "Cyber security (Mandatory Course -IV)", "credits": 0, "max_int": 40, "max_ext": 60 },
+      { "code": "L32T2", "title": "Foundations of Entrepreneurship (Audit course -IV)", "credits": 0, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-1": [
+      { "code": "L414A", "title": "Microwave Engineering", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "L414B", "title": "Computer Networks", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEE4", "title": "PE-4", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEE5", "title": "Mandatory MOOC(PE-5)", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEO4", "title": "OE-4", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L4141", "title": "Microwave Engineering Lab", "credits": 2, "max_int": 40, "max_ext": 60 },
+      { "code": "L4142", "title": "Mini Project", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "L4143", "title": "Project Stage-I", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "L41M4", "title": "Programmable Logic Controllers (Mandatory -V)", "credits": 0, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-2": [
+      { "code": "BTECEE6", "title": "PE-6", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTECEO5", "title": "OE-5", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "L4241", "title": "Seminar", "credits": 1, "max_int": 50, "max_ext": 0 },
+      { "code": "L4242", "title": "Project Stage 2", "credits": 8, "max_int": 40, "max_ext": 60 }
+    ]
+  }
+}

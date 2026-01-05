@@ -1,0 +1,84 @@
+{
+  "branch": "CSE",
+  "semesters": {
+    "1-1": [
+      { "code": "M110A", "title": "Matrices And Calculus", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M110D", "title": "Engineering Chemistry", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M110C", "title": "English For Skill Enhancement", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M115A", "title": "Elements of CS & Eng", "credits": 1, "max_int": 50, "max_ext": 0 },
+      { "code": "M115B", "title": "Programming for Problem Solving", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M1102", "title": "Chemistry Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1103", "title": "English Language Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1151", "title": "Programming Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1132", "title": "CAE Graphics", "credits": 2.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "1-2": [
+      { "code": "M120A", "title": "Diff Equations & Vector Calc", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M120B", "title": "Applied Physics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M122A", "title": "Basic Electrical Eng", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M125A", "title": "Data Structure", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M1201", "title": "Physics Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1221", "title": "Basic Electrical Eng Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1252", "title": "Data Structure Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M1233", "title": "Eng & IT Workshop", "credits": 2.5, "max_int": 40, "max_ext": 60 }
+    ],
+    "2-1": [
+      { "code": "M210A", "title": "Probability and Statistics", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M214E", "title": "Digital Logic Design", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M215C", "title": "Design and Analysis of Alg.", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M215B", "title": "Python Programming", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M216D", "title": "DBMS", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M2151", "title": "Python Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M2162", "title": "DBMS Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M2153", "title": "Internship I", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "2-2": [
+      { "code": "M225B", "title": "Comp Org & Architecture", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M225A", "title": "Math Foundations of CS", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M226A", "title": "OOP through Java", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M225F", "title": "Operating Systems", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M225E", "title": "Computer Networks", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M2261", "title": "Java Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M2252", "title": "OS Lab", "credits": 1.5, "max_int": 40, "max_ext": 60 },
+      { "code": "M2253", "title": "Node JS/ React JS/ Django", "credits": 1, "max_int": 40, "max_ext": 60 }
+    ],
+    "3-1": [
+      { "code": "M32EA", "title": "Bus. Eco & Fin. Analysis", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSEE1", "title": "Professional Elective - I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSEO1", "title": "Open Elective - I", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M315A", "title": "DevOps", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M316C", "title": "Software Engineering", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M3152", "title": "DevOps Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3163", "title": "SE Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "DV", "title": "Data Visualization", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3153", "title": "Internship II", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ],
+    "3-2": [
+      { "code": "BTCSEE2", "title": "Professional Elective - II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSEE3", "title": "Professional Elective - III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSEO2", "title": "Open Elective - II", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M325A", "title": "FLAT", "credits": 4, "max_int": 40, "max_ext": 60 },
+      { "code": "M32AB", "title": "Machine Learning", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M32A2", "title": "Machine Learning Lab", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3251", "title": "UI Design - Flutter", "credits": 1, "max_int": 40, "max_ext": 60 },
+      { "code": "M3201", "title": "Life Skills Lab", "credits": 2, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-1": [
+      { "code": "BTCSEE4", "title": "Professional Elective - IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSEE5", "title": "Professional Elective - V", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSEO3", "title": "Open Elective - III", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M415D", "title": "Compiler Design", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M41DA", "title": "Cryptography & Net Sec", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M4152", "title": "Industry Mini Project", "credits": 2, "max_int": 50, "max_ext": 0 },
+      { "code": "M4153", "title": "Major Project Phase-I", "credits": 2, "max_int": 100, "max_ext": 0 },
+      { "code": "M41DF", "title": "CNS Lab", "credits": 1, "max_int": 40, "max_ext": 60 }
+    ],
+    "4-2": [
+      { "code": "BTCSEE6", "title": "Professional Elective - VI", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "BTCSEO4", "title": "Open Elective - IV", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M425A", "title": "Organizational Behaviour", "credits": 3, "max_int": 40, "max_ext": 60 },
+      { "code": "M4251", "title": "Major Project Phase-II", "credits": 10, "max_int": 40, "max_ext": 60 },
+      { "code": "M4252", "title": "Seminar", "credits": 1, "max_int": 50, "max_ext": 0 }
+    ]
+  }
+}
